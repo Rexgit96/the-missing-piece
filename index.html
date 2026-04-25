@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Missing Piece | Public Mystery Network</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <nav class="topbar">
+          <div class="brand">
+            <span class="brand-mark">MP</span>
+            <div>
+              <p class="eyebrow">Public mystery network</p>
+              <h1>The Missing Piece</h1>
+            </div>
+          </div>
+          <a class="top-link" href="#casefiles">Browse case files</a>
+        </nav>
+
+        <div class="hero-grid">
+          <section class="hero-copy">
+            <p class="eyebrow">Research. Map. Mobilize.</p>
+            <h2>Turn lost-to-history mysteries into public missions people can actually help solve.</h2>
+            <p class="hero-text">
+              The Missing Piece is a platform for collecting historical mysteries, defining the exact evidence gaps that keep
+              them unsolved, rating which cases are actually worth pursuing, and only promoting the strongest ones into public missions.
+            </p>
+            <div class="hero-badges">
+              <span>100 rated candidates</span>
+              <span>25 active research cases</span>
+              <span>6 live launch cases</span>
+            </div>
+          </section>
+
+          <aside class="hero-panel">
+            <div class="signal-card">
+              <p class="panel-label">Editorial mission</p>
+              <h3>Turn curiosity into disciplined investigation by choosing sourceable mysteries, defining the missing piece, and giving people a real way to help.</h3>
+              <ul class="signal-list">
+                <li>Build a raw intake list from structured, sourceable cases.</li>
+                <li>Create a deeper review brief for every strong case before it reaches the public.</li>
+                <li>Launch only the mysteries that have both a compelling story and a credible research path.</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </header>
+
+      <main>
+        <section id="standalone-case-page" class="panel standalone-page hidden">
+          <div id="standalone-case-shell"></div>
+        </section>
+
+        <section class="panel about-panel">
+          <div class="about-grid">
+            <article class="about-copy">
+              <div class="section-heading">
+                <p class="eyebrow">About</p>
+                <h3>Why this exists</h3>
+              </div>
+              <p class="about-text">
+                The Missing Piece was born from a lifelong fascination with adventure, history, and the mysteries that never quite got solved.
+              </p>
+              <p class="about-text">
+                Growing up, I was drawn to stories like <em>Indiana Jones</em>, <em>Sahara</em>, <em>Fool&rsquo;s Gold</em>, and
+                <em>The Da Vinci Code</em>. What stayed with me wasn&rsquo;t just the excitement. It was the idea that the world is still
+                full of lost artifacts, unanswered questions, hidden histories, and missing pieces waiting to be found. These stories
+                could move from the Caribbean to the Knights Templar, from the lost Library of Alexandria to Atlantis, from vanished
+                treasures to wartime mysteries, and make history feel alive.
+              </p>
+              <p class="about-text">
+                As I got older, that fascination became more real. I started listening to history podcasts, reading more deeply, and
+                following the real mysteries that still sit unresolved across the world. I became obsessed with the idea that many of
+                these stories are not just legends or fiction. Some are real historical puzzles with genuine gaps in the record,
+                overlooked clues, and questions that may still have answers.
+              </p>
+              <p class="about-text">
+                That curiosity has shaped the way I travel and the way I see the world. Whenever I go somewhere new, I find myself
+                looking for the unsolved mystery nearby. I want to know what happened there, what was lost, and whether there is still
+                something left to uncover.
+              </p>
+              <p class="about-text">
+                The Missing Piece is my attempt to bring that feeling to life. This platform is being built to collect historical
+                mysteries, identify the specific missing piece that keeps each one unresolved, and open them up in a way that regular
+                people can actually engage with. The goal is not to turn history into fantasy. It is to make curiosity actionable.
+              </p>
+              <p class="about-text">
+                I believe history is not finished. There are still discoveries out there. Some may be major. Some may be small. But
+                each one has the power to reconnect us with the past and remind us that ordinary people can still help uncover
+                extraordinary things.
+              </p>
+            </article>
+
+            <aside class="about-rail">
+              <div class="summary-card">
+                <p class="eyebrow">Core belief</p>
+                <div class="score-value">Everyone should have the opportunity to find and solve mysteries.</div>
+                <p class="summary-copy">The point is not to keep discovery behind expert walls. The point is to invite more people into the hunt responsibly.</p>
+              </div>
+              <div class="summary-card">
+                <p class="eyebrow">Built from</p>
+                <div class="score-breakdown">
+                  <span class="score-pill">Adventure stories</span>
+                  <span class="score-pill">History podcasts</span>
+                  <span class="score-pill">Travel curiosity</span>
+                  <span class="score-pill">Real research</span>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="panel launch-panel">
+          <div class="section-heading">
+            <p class="eyebrow">Live launch cases</p>
+            <h3>The first public mysteries are now live</h3>
+            <p>
+              These are the first cases approved for the public-facing launch. The remaining shortlist stays in reserve until a later wave.
+            </p>
+          </div>
+          <div id="launch-case-grid" class="approval-grid"></div>
+        </section>
+
+        <section id="review-panel" class="section-grid">
+          <article class="panel form-panel">
+            <div class="section-heading">
+              <p class="eyebrow">Case intake logic</p>
+              <h3>Filter the 100-case intake board</h3>
+              <p>
+                The key workflow now is editorial: collect a lot of plausible cases, score them, promote only the best into
+                research, and keep every public launch decision behind explicit approval.
+              </p>
+            </div>
+
+            <form id="mission-form" class="profile-form">
+              <div class="form-section">
+                <div class="section-subhead">
+                  <p class="eyebrow">Discovery filters</p>
+                  <h4>Narrow the investigation board</h4>
+                </div>
+
+                <div class="form-grid">
+                  <label>
+                    Editorial status
+                    <select name="editorialStatus">
+                      <option value="all">All statuses</option>
+                      <option value="candidate">Candidate</option>
+                      <option value="researching">Researching</option>
+                      <option value="flagged">Flagged</option>
+                      <option value="published">Published</option>
+                    </select>
+                  </label>
+
+                  <label>
+                    Era
+                    <select name="era">
+                      <option value="all">All eras</option>
+                      <option value="ancient">Ancient</option>
+                      <option value="early-modern">Early modern</option>
+                      <option value="modern">Modern</option>
+                    </select>
+                  </label>
+
+                  <label>
+                    Region
+                    <select name="region">
+                      <option value="all">All regions</option>
+                      <option value="north-america">North America</option>
+                      <option value="europe">Europe</option>
+                      <option value="global">Global / unclear</option>
+                    </select>
+                  </label>
+
+                  <label>
+                    Mystery type
+                    <select name="category">
+                      <option value="all">All types</option>
+                      <option value="artifact">Lost artifact</option>
+                      <option value="disappearance">Disappearance</option>
+                      <option value="document">Missing document / code</option>
+                      <option value="event">Unexplained event</option>
+                      <option value="expedition">Expedition</option>
+                    </select>
+                  </label>
+
+                  <label>
+                    Public accessibility
+                    <select name="accessibility">
+                      <option value="all">All access levels</option>
+                      <option value="high">High</option>
+                      <option value="medium">Medium</option>
+                      <option value="low">Low</option>
+                    </select>
+                  </label>
+
+                  <label>
+                    Sort by
+                    <select name="sortBy">
+                      <option value="launchScore">Launch score</option>
+                      <option value="publicInterest">Public interest</option>
+                      <option value="sourceTrail">Source trail</option>
+                      <option value="title">Title</option>
+                    </select>
+                  </label>
+                </div>
+              </div>
+            </form>
+          </article>
+
+          <article class="panel insight-panel">
+            <div class="section-heading">
+              <p class="eyebrow">Program snapshot</p>
+              <h3>What the pipeline looks like right now</h3>
+            </div>
+
+            <div id="mission-summary" class="summary-stack"></div>
+          </article>
+        </section>
+
+        <section id="casefiles" class="panel issuer-panel">
+          <div class="section-heading">
+            <p class="eyebrow">Candidate pool</p>
+            <h3>100 structured cases, rated before promotion</h3>
+            <p>
+              These are not all public-ready. Some are still raw candidates, some are in active research, and a few are flagged as
+              high-noise until better sourcing appears.
+            </p>
+          </div>
+          <div id="case-grid" class="issuer-grid"></div>
+        </section>
+
+        <section id="case-review" class="section-grid">
+          <article class="panel recommendations-panel">
+            <div class="section-heading">
+              <p class="eyebrow">Editorial brief</p>
+              <h3>Selected case review</h3>
+            </div>
+            <div id="case-spotlight" class="recommendation-list"></div>
+          </article>
+
+          <article class="panel roadmap-panel">
+            <div class="section-heading">
+              <p class="eyebrow">Sourcing and approval</p>
+              <h3>Where to get cases and what waits for your sign-off</h3>
+            </div>
+            <div id="launch-blueprint" class="timeline-graphic"></div>
+            <div id="mission-roadmap" class="roadmap"></div>
+          </article>
+        </section>
+
+        <section class="panel approval-panel">
+          <div class="section-heading">
+            <p class="eyebrow">Launch approval packet</p>
+            <h3>Which shortlist cases are live now and which should wait</h3>
+            <p>
+              The first launch wave is now live. This packet shows what made the cut and which reserve cases are being held for later.
+            </p>
+          </div>
+          <div id="approval-packet" class="approval-grid"></div>
+        </section>
+
+        <section class="panel scoring-panel">
+          <div class="section-heading">
+            <p class="eyebrow">How scoring works</p>
+            <h3>What the launch score and rating actually mean</h3>
+            <p>
+              Every case is scored before it is promoted. The number is the weighted launch score, and the letter grade is the editorial tier.
+            </p>
+          </div>
+          <div class="approval-grid scoring-grid">
+            <article class="summary-card">
+              <p class="eyebrow">Launch score</p>
+              <div class="score-value">39</div>
+              <p class="summary-copy">A higher number means the case is stronger for launch based on interest, sources, clarity, actionability, and noise.</p>
+            </article>
+            <article class="summary-card">
+              <p class="eyebrow">A rating</p>
+              <div class="score-value">Top tier</div>
+              <p class="summary-copy">An A-rated case is one of the strongest launch candidates in the current editorial system.</p>
+            </article>
+            <article class="summary-card">
+              <p class="eyebrow">Formula</p>
+              <div class="score-breakdown">
+                <span class="score-pill">Interest x3</span>
+                <span class="score-pill">Sources x2</span>
+                <span class="score-pill">Clarity x2</span>
+                <span class="score-pill">Actionability x2</span>
+                <span class="score-pill warn">Noise x-1</span>
+              </div>
+              <p class="summary-copy">Strong cases rise because they are compelling and researchable. Noisy myth-heavy cases lose points.</p>
+            </article>
+            <article class="summary-card">
+              <p class="eyebrow">Rating scale</p>
+              <div class="score-breakdown">
+                <span class="score-pill">A = 28+</span>
+                <span class="score-pill">B = 23+</span>
+                <span class="score-pill">C = 18+</span>
+                <span class="score-pill">D = under 18</span>
+              </div>
+              <p class="summary-copy">The letter grade is just a faster way to read the score when comparing many cases at once.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-grid">
+          <article class="panel form-panel">
+            <div class="section-heading">
+              <p class="eyebrow">Public contribution flow</p>
+              <h3>Draft a lead submission</h3>
+              <p>
+                This simulates the intake your community would use: where the lead came from, what evidence exists, and why the tip
+                is worth investigating.
+              </p>
+            </div>
+
+            <form id="lead-form" class="profile-form">
+              <div class="form-section">
+                <div class="form-grid">
+                  <label>
+                    Case
+                    <select id="lead-case" name="leadCaseId"></select>
+                  </label>
+
+                  <label>
+                    Evidence gap
+                    <select id="lead-gap" name="evidenceGap"></select>
+                  </label>
+
+                  <label>
+                    Alias
+                    <input type="text" name="alias" value="ArchiveHawk" maxlength="50" />
+                  </label>
+
+                  <label>
+                    Lead type
+                    <select name="leadType">
+                      <option value="archive">Archive find</option>
+                      <option value="location">Location clue</option>
+                      <option value="artifact">Artifact sighting</option>
+                      <option value="witness">Witness / oral history</option>
+                    </select>
+                  </label>
+
+                  <label>
+                    Location or collection
+                    <input type="text" name="location" value="Boston, MA" maxlength="120" />
+                  </label>
+
+                  <label>
+                    Confidence level
+                    <select name="confidence">
+                      <option value="strong">Strong</option>
+                      <option value="medium">Medium</option>
+                      <option value="speculative">Speculative</option>
+                    </select>
+                  </label>
+                </div>
+
+                <label>
+                  Evidence note
+                  <textarea
+                    name="evidence"
+                    rows="6"
+                    placeholder="Describe the clue, source, and what missing piece it might connect to."
+                  >Found a local article mentioning a possible transport route that overlaps with a known evidence gap.</textarea>
+                </label>
+              </div>
+            </form>
+          </article>
+
+          <article class="panel insight-panel">
+            <div class="section-heading">
+              <p class="eyebrow">Submission preview</p>
+              <h3>What the investigator team would receive</h3>
+            </div>
+            <div id="lead-preview" class="summary-stack"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script defer src="./data/mysteries.js"></script>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
